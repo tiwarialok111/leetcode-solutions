@@ -180,6 +180,7 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 ## Union-Find
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/tiwarialok111/leetcode-solutions/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/tiwarialok111/leetcode-solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Database
@@ -295,4 +296,8 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/tiwarialok111/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->

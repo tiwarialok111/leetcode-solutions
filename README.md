@@ -280,6 +280,7 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/tiwarialok111/leetcode-solutions/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwarialok111/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/tiwarialok111/leetcode-solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Binary Indexed Tree
 |  |
@@ -292,6 +293,7 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 ## Depth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwarialok111/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/tiwarialok111/leetcode-solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Design
 |  |
@@ -305,6 +307,7 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwarialok111/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Number Theory
 |  |
@@ -326,4 +329,12 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/tiwarialok111/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwarialok111/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwarialok111/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->

@@ -32,6 +32,7 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/tiwarialok111/leetcode-solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/tiwarialok111/leetcode-solutions/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2295-replace-elements-in-an-array](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/tiwarialok111/leetcode-solutions/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/tiwarialok111/leetcode-solutions/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
@@ -81,6 +82,7 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/tiwarialok111/leetcode-solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/tiwarialok111/leetcode-solutions/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2103-rings-and-rods](https://github.com/tiwarialok111/leetcode-solutions/tree/main/2103-rings-and-rods/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/tiwarialok111/leetcode-solutions/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/tiwarialok111/leetcode-solutions/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
@@ -233,6 +235,7 @@ Sync: Solutions are automatically synced using LeetHub-3.0.
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/tiwarialok111/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/tiwarialok111/leetcode-solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/tiwarialok111/leetcode-solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/tiwarialok111/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
